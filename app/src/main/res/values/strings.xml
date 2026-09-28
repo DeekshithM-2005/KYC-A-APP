@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">BlockID</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_identity">Identity</string>
+    <string name="nav_access">Access</string>
+    <string name="nav_activity">Activity</string>
+
+    <!-- Common -->
+    <string name="continue_action">Continue</string>
+    <string name="retry">Retry</string>
+    <string name="cancel">Cancel</string>
+    <string name="close">Close</string>
+    <string name="loading">Loading…</string>
+
+    <!-- Auth -->
+    <string name="login_title">BlockID</string>
+    <string name="login_subtitle">Your identity.\nYour access.\nYour control.</string>
+    <string name="phone_number_hint">Phone number</string>
+    <string name="unlock_biometric">Unlock with biometrics</string>
+
+    <!-- Status -->
+    <string name="status_verified">Verified</string>
+    <string name="status_pending">Pending</string>
+    <string name="status_not_verified">Not Verified</string>
+
+    <!-- Home -->
+    <string name="greeting_morning">Good morning</string>
+    <string name="greeting_afternoon">Good afternoon</string>
+    <string name="greeting_evening">Good evening</string>
+    <string name="your_identity">Your identity</string>
+    <string name="security_status">Security</string>
+    <string name="recent_activity">Recent activity</string>
+
+    <!-- Identity -->
+    <string name="digital_identity">Digital Identity</string>
+    <string name="blockid_id">BlockID ID</string>
+    <string name="verification_details">View verification details</string>
+    <string name="share_identity">Share identity</string>
+
+    <!-- Access -->
+    <string name="access_control">Access Control</string>
+    <string name="pending_requests">Pending requests</string>
+    <string name="active_permissions">Active permissions</string>
+    <string name="allow_access">Allow access</string>
+    <string name="deny_request">Deny request</string>
+    <string name="revoke_access">Revoke access</string>
+
+    <!-- Activity -->
+    <string name="activity_timeline">Activity</string>
+    <string name="no_activity">No activity yet</string>
+    <string name="no_activity_desc">Your verification and access activity will appear here.</string>
+
+    <!-- Errors -->
+    <string name="error_generic">Something went wrong</string>
+    <string name="error_network">Connection unavailable. Please check your internet connection and try again.</string>
+    <string name="error_blockchain">Blockchain connection unavailable. Your data has not been lost. Try again when the network connection is restored.</string>
+
+    <!-- Empty States -->
+    <string name="empty_documents">No documents</string>
+    <string name="empty_documents_desc">Your KYC documents will appear here once uploaded.</string>
+    <string name="empty_access">No access requests</string>
+    <string name="empty_access_desc">Verification requests from institutions will appear here.</string>
+</resources>

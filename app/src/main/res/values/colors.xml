@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Splash / XML-level colors (Compose theme defines the real palette) -->
+    <color name="splash_background">#FF1A1A1A</color>
+    <color name="ic_launcher_background">#FF1A1A1A</color>
+    <color name="accent_green">#FF3D8B5F</color>
+    <color name="warm_white">#FFFAFAF8</color>
+</resources>
