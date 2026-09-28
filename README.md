@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # BlockID: Sovereign Decentralized Identity Platform
 
 BlockID is an enterprise-grade, privacy-first decentralized identity (DID) platform built on **Android (Jetpack Compose)**, **Ethereum Sepolia Testnet**, and **Supabase**.
@@ -106,3 +107,6 @@ npm test
 # Deploy to Sepolia Testnet
 npx hardhat run scripts/deploy.ts --network sepolia
 ```
+=======
+# KYC-A-APP
+>>>>>>> 7f036f1e85db62baba469f71cdb8a16f8696740c
